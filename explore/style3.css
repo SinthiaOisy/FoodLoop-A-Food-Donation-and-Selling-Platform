@@ -375,3 +375,31 @@
 .user-dropdown a:hover, .user-dropdown button:hover { 
   background-color: #dff3e6; 
 }
+
+
+/* Food request quantity form */
+.food-card form {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.food-card form label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.food-card form input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d5ddd5;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.food-card form input[type="number"]:focus {
+    outline: none;
+    border-color: #2e7d32;
+}
